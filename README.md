@@ -1,6 +1,6 @@
 # Roman Ustinov
 
-Personal site built with Eleventy. Use Node.js 24 and run `npm ci`, then
+Personal site built with Eleventy. Use Node.js 26 and run `npm ci`, then
 `npm start` for live reload or `npm run build` to generate `_site/index.html`.
 
 Edit the page in `src/index.njk`. Eleventy inlines the stylesheet and renders
