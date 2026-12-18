@@ -6,6 +6,7 @@
     "build": "eleventy --input=src"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.6"
+    "@11ty/eleventy": "3.1.6",
+    "colorjs.io": "^0.7.1"
   }
 }

@@ -1,9 +1,9 @@
 :root {
-  --ink: #151e33;
-  --blue: #204dc2;
-  --paper: #faf9f4;
-  --rule: #c8cbd0;
-  --muted: #49546a;
+  --ink: light-dark(oklch(23.8% 0.043 266), oklch(95.5% 0.006 265));
+  --blue: light-dark(oklch(46.7% 0.190 264), oklch(70.3% 0.155 263));
+  --paper: light-dark(oklch(98.2% 0.007 97), oklch(19.2% 0.026 267));
+  --rule: light-dark(oklch(84.1% 0.008 261), oklch(30.9% 0.039 264));
+  --muted: light-dark(oklch(44.5% 0.039 264), oklch(72.3% 0.036 264));
   color: var(--ink);
   background: var(--paper);
   font: 100%/1.55 system-ui, sans-serif;
@@ -43,7 +43,7 @@ body > header > a, main header div > p:first-child, small {
 
 strong {
   background: var(--blue);
-  color: white;
+  color: light-dark(white, var(--paper));
   padding: .45em;
   letter-spacing: -.06em;
 }
@@ -69,7 +69,7 @@ main header div > p:first-child::before {
   width: .65em;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #ee552b;
+  background: oklch(65.0% 0.196 36);
   margin-right: .65em;
 }
 
@@ -98,7 +98,7 @@ p + p, article p, #contact p {
 p + p { margin-block: 1.2rem 2rem; max-width: 44ch }
 p a { color: var(--blue); text-decoration: underline }
 address a::after, h3 a::after { content: " ↗" / ""; color: var(--blue) }
-address a:first-child { padding: .7em 1.1em; background: var(--blue); color: white }
+address a:first-child { padding: .7em 1.1em; background: var(--blue); color: light-dark(white, var(--paper)) }
 address a:first-child::after { color: inherit }
 svg { display: block; width: 100%; height: auto; color: var(--blue) }
 
