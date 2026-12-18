@@ -1,0 +1,11 @@
+{
+  "name": "personal-site",
+  "private": true,
+  "scripts": {
+    "start": "eleventy --serve --input=src",
+    "build": "eleventy --input=src"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.6"
+  }
+}
