@@ -1,6 +1,7 @@
 {
   "name": "personal-site",
   "private": true,
+  "type": "module",
   "scripts": {
     "start": "eleventy --serve --input=src",
     "build": "eleventy --input=src"

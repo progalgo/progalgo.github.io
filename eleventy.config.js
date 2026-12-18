@@ -1,5 +1,5 @@
-const fs = require("node:fs");
-const path = require("node:path");
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 function extractLightDarkTokens(css) {
   const tokens = {};
@@ -25,10 +25,10 @@ function extractLightDarkTokens(css) {
   return tokens;
 }
 
-module.exports = function (eleventyConfig) {
+export default function (eleventyConfig) {
   eleventyConfig.on("eleventy.after", async () => {
     const { default: Color } = await import("colorjs.io");
-    const css = fs.readFileSync(path.join(__dirname, "src", "_includes", "site.css"), "utf8");
+    const css = readFileSync(join(__dirname, "src", "_includes", "site.css"), "utf8");
     const tokens = extractLightDarkTokens(css);
 
     const checks = [

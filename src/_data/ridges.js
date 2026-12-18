@@ -1,7 +1,7 @@
 // Draw successive cross-sections from the far ridge to the foreground.
 const hill = (x, y) => Math.exp(-x * x - y * y);
 
-module.exports = Array.from({ length: 48 }, (_, row) => {
+export default Array.from({ length: 48 }, (_, row) => {
   const y = row / 47;
   const points = Array.from({ length: 81 }, (_, col) => {
     const x = col / 80;
