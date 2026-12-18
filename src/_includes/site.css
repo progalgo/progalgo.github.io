@@ -1,0 +1,128 @@
+:root {
+  --ink: #151e33;
+  --blue: #204dc2;
+  --paper: #faf9f4;
+  --rule: #c8cbd0;
+  --muted: #49546a;
+  color: var(--ink);
+  background: var(--paper);
+  font: 100%/1.55 system-ui, sans-serif;
+  scroll-padding-top: 2rem;
+}
+
+body {
+  width: min(88%, 72rem);
+  margin: auto;
+}
+
+h1, h2, h3, h4, p { margin: 0 }
+h1, h2, h3 { line-height: 1.05; letter-spacing: -.045em }
+a { color: inherit; text-underline-offset: .22em }
+a:hover { color: var(--blue); text-decoration: underline }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px }
+body > a:not(:focus) { position: absolute; left: -100vw }
+body > header, footer, nav, address {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem clamp(1rem, 3vw, 2rem);
+  font-style: normal;
+  font-weight: 550;
+}
+
+body > header, footer {
+  justify-content: space-between;
+  padding-block: 1.5rem;
+  font-size: .95rem;
+}
+
+header a, h3 a { text-decoration: none }
+body > header > a, main header div > p:first-child, small {
+  font: .875rem/1.5 ui-monospace, Consolas, monospace;
+}
+
+strong {
+  background: var(--blue);
+  color: white;
+  padding: .45em;
+  letter-spacing: -.06em;
+}
+
+main > header, section, footer { border-top: 1px solid var(--rule) }
+main > header, section { padding-block: clamp(3rem, 6vw, 5.5rem) }
+main > header {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+main header div > p:first-child {
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--muted);
+}
+
+main header div > p:first-child::before {
+  content: "";
+  display: inline-block;
+  width: .65em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ee552b;
+  margin-right: .65em;
+}
+
+h1 {
+  font-size: clamp(3.2rem, 1rem + 6.7vw, 8rem);
+  letter-spacing: -.075em;
+  line-height: .94;
+  max-width: 7ch;
+  margin-block: .22em;
+}
+
+h1 + p, #contact > a {
+  color: var(--blue);
+  font-size: clamp(1.25rem, .95rem + 1.1vw, 1.85rem);
+  font-weight: 550;
+  letter-spacing: -.035em;
+}
+
+p + p, article p, #contact p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 60ch;
+  text-wrap: pretty;
+}
+
+p + p { margin-block: 1.2rem 2rem; max-width: 44ch }
+p a { color: var(--blue); text-decoration: underline }
+address a::after, h3 a::after { content: " ↗" / ""; color: var(--blue) }
+address a:first-child { padding: .7em 1.1em; background: var(--blue); color: white }
+address a:first-child::after { color: inherit }
+svg { display: block; width: 100%; height: auto; color: var(--blue) }
+
+h2 { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin-bottom: .8em }
+article {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 1rem 3rem;
+  padding-block: 2rem;
+}
+
+article + article { border-top: 1px solid var(--rule) }
+article:last-child { padding-bottom: 0 }
+h3 { font-size: 1.65rem; text-wrap: balance }
+h4 { margin-bottom: .45rem; font-size: 1.12rem }
+small { display: block; margin-top: .85rem; color: var(--muted); letter-spacing: normal }
+#contact p { margin-bottom: 1.5rem }
+footer { margin-bottom: 1rem }
+
+@media (width < 48rem) {
+  main > header, article { grid-template-columns: 1fr }
+  svg { max-width: 28rem; margin-inline: auto }
+  h1 { font-size: clamp(3.5rem, 1.5rem + 10vw, 7rem) }
+  nav { width: 100%; justify-content: space-between }
+  address { font-size: .9rem }
+  body > header { padding-block: 1.25rem 1rem }
+}

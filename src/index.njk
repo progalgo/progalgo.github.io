@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roman Ustinov — Software engineer &amp; architect</title>
+  <meta name="description" content="Software engineer and architect in Gyumri, Armenia. Building Dwellyst and exploring cities, compilers and software systems.">
+  <style>{% include "site.css" %}</style>
+</head>
+<body id="top">
+  <a href="#intro">Skip to content</a>
+  <header>
+    <a href="#top" aria-label="Roman Ustinov, home"><strong>RU</strong> / progalgo</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="intro">
+    <header>
+      <div>
+        <p>Gyumri, Armenia</p>
+        <h1>Roman Ustinov</h1>
+        <p>Software engineer &amp; architect</p>
+        <p>I’ve spent over a decade building software, from compilers for industrial controllers to tools for exploring cities. These days I’m building <a href="#dwellyst">Dwellyst</a>.</p>
+        <address>
+          <a href="mailto:roman@progalgo.name">Email me</a>
+          <a href="https://github.com/progalgo">GitHub</a>
+          <a href="https://www.linkedin.com/in/roman-ustinov-software-engineer/">LinkedIn</a>
+        </address>
+      </div>
+      {% include "landscape.njk" %}
+    </header>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <article id="dwellyst">
+        <h3><a href="https://city.dwellyst.app/map">Dwellyst</a></h3>
+        <div>
+          <p>Can I walk to the grocery store in ten minutes? A circle on a map can’t tell me whether there’s a bridge across the river. I’m building a map that follows the streets you can actually walk.</p>
+          <small>OpenStreetMap · Valhalla · Python</small>
+        </div>
+      </article>
+      <article>
+        <h3><a href="https://chromewebstore.google.com/detail/gegeledpdkffplilahddkgilopohhjed">Housepinch</a></h3>
+        <div>
+          <p>I built Dwellyst’s browser extension to bring neighborhood information into apartment listings on list.am. You can check the area while you’re still looking at the apartment.</p>
+          <small>Chrome extension · Cloudflare Workers</small>
+        </div>
+      </article>
+      <article>
+        <h3>Lunar South Pole Explorer</h3>
+        <div>
+          <p>For NASA Space Apps, my teammates and I explored how to show a potential landing site from an astronaut’s perspective. One surprisingly tricky question was how large Earth should look from the Moon.</p>
+          <small>3D visualization · Lunar terrain</small>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <h3>Security Vision <small>2024–2026</small></h3>
+        <div>
+          <h4>Software engineer</h4>
+          <p>I worked on the platform team with ASP.NET Core, Angular and SQL. I refactored the audit trail to separate what happened from the kind of object it happened to.</p>
+        </div>
+      </article>
+      <article>
+        <h3>AV Soft <small>2024</small></h3>
+        <div>
+          <h4>Software architect</h4>
+          <p>I worked on the architecture of a network deception product that uses decoys to reveal suspicious activity.</p>
+        </div>
+      </article>
+      <article>
+        <h3>Elara <small>2018–2020</small></h3>
+        <div>
+          <h4>Senior system software engineer</h4>
+          <p>I worked on a compiler, runtime and IDE for programmable logic controllers. Rewriting parts of the startup code cut controller reboot time by a factor of roughly 100.</p>
+        </div>
+      </article>
+      <article>
+        <h3>Unium <small>2016–2018</small></h3>
+        <div>
+          <h4>Computer science instructor &amp; senior IT engineer</h4>
+          <p>I taught computer science and worked on the IT infrastructure behind the classes.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <p>I’m interested in roles where I can design systems and still write the code. I’m also happy to talk about programming languages, public transit or why a particular street feels good to walk down.</p>
+      <a href="mailto:roman@progalgo.name">roman@progalgo.name</a>
+    </section>
+  </main>
+  <footer>Roman Ustinov <a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
