@@ -28,7 +28,7 @@ function extractLightDarkTokens(css) {
 export default function (eleventyConfig) {
   eleventyConfig.on("eleventy.after", async () => {
     const { default: Color } = await import("colorjs.io");
-    const css = readFileSync(join(__dirname, "src", "_includes", "site.css"), "utf8");
+    const css = readFileSync(join(import.meta.dirname, "src", "_includes", "site.css"), "utf8");
     const tokens = extractLightDarkTokens(css);
 
     const checks = [
